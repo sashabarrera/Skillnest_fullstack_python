@@ -52,7 +52,7 @@ print("Hola" + str(numero) + "!")
 # ---------------------------------------------------------------
 comida1 = "pizza"
 comida2 = "hamburguesa"
-
+comidaFavorita = "Chorrillana"
 
 # a) Con .format()
 # (tu código aquí)
@@ -65,7 +65,7 @@ print("Me encanta comer {} e {}".format(comida1 , comida2))
 print("Me encanta comer {comida1} e {comida2}")
 
 
-comidaFavorita = "Moster"
+
 # Desafío bonus: Usa al menos un método de cadena adicional.
 # Ejemplo: .upper(), .lower(), .replace(), etc.
 # ---------------------------------------------------------------
@@ -73,3 +73,24 @@ comidaFavorita = "Moster"
 
 print(f"""¡ME ENCANTA COMER {comida1.upper()} y {comida2.upper()}!
 aunque me gusta mas la {comidaFavorita.lower()}.""")
+
+#Desafio extra 
+#Crear una lista con las letras separadas de las palabras 
+#"Parangaricutirimicuaro"
+#Crear 4 variables con palabras utilizando las letras de esta lista. 
+# (Utilizando posiciones)
+#Uniendolas en una frase final.
+#Ejemplo: "Acuario"
+
+letras = [
+    'P', 'a', 'r', 'a', 'n', 'g', 'a', 'r', 'i', 'c', 'u', 
+    't', 'i', 'r', 'i', 'm', 'i', 'c', 'u', 'a', 'r', 'o'
+]
+
+una = letras[10] + letras[4] + letras[1]
+rana = letras[2] + letras[1] + letras[4] + letras[6]
+toma = letras[11] + letras[21] + letras[15] + letras[3]
+agua = letras[1] + letras[5] + letras[10] + letras[1]
+
+fraseFinal = f"{una} {rana} {toma} {agua}."
+print(fraseFinal)
