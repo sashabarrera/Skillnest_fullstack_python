@@ -1,7 +1,8 @@
 #🔹Tipos de datos primitivos
 #Estos son los elementos básicos de un lenguaje. La mayoría de los lenguajes comparten estos en común.
 
-#🔘 Booleanos: Se utiliza para representar valores de verdad en la lógica. Solamente puede tener dos valores: True o False (Nota que ponemos la T y la F en mayúsculas).
+#🔘 Booleanos: Se utiliza para representar valores de verdad en la lógica. Solamente puede tener dos valores: True o False 
+# (Nota que ponemos la T y la F en mayúsculas).
 
 mayor_edad = True
 tiene_bigote = False
@@ -18,7 +19,8 @@ frase = "Anita lava la tina"
 #🧩 Tipos de datos compuestos
 #Estas con colecciones compuestas de los datos primitivos vistos anteriormente.
 
-#📋 Listas: Tipo de datos mutable (que puede cambiar) y contiene un conjunto de distintos valores. Suele utilizarse para almacenar información relacionada.
+#📋 Listas: Tipo de datos mutable (que puede cambiar) y contiene un conjunto de distintos valores. 
+# Suele utilizarse para almacenar información relacionada.
 
 lista_vacia = [] # [] ---> Arrglo o lista (Array)
 gatos = ["Garfield", "Silvestre", "Hello Kitty"]
