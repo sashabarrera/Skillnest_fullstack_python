@@ -130,11 +130,14 @@ print(frozen) #Imprime: ['Elsa', 'Anna']
 # Algunos métodos comunes para las listas son:
 listaSerie = ["One Piece", "Given", "Slam Dunk", "Chavo del 8", "The Big bang Theory", "The Simpsons", "Soy Luna"]
 # list.append(valor): añade un valor al final de la lista.
-listaSerie.append("Shrek")
+serieliminada = listaSerie.append("Shrek")
 # list.pop(índice): elimina un valor en la posición dada. Si no se pasa ningún parámetro, se eliminará el último valor en la lista.
 listaSerie.pop(0)
+
 # list.index(valor): devuelve el índice (posición) del valor dado si existe en la lista y genera un error si no existe.
-listaSerie.index()
+print("El indice de The Simpsons es: " , listaSerie.index("The Simpsons"))
+
+
 # list.reverse(): invierte el orden de los elementos, en su lugar.*
 listaSerie.reverse()
 # list.sort(): ordena los elementos de menor a mayor, o alfabéticamente para cadenas.
