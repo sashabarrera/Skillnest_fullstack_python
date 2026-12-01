@@ -17,7 +17,7 @@ print("Hola,mundo")
 # ---------------------------------------------------------------
 nombre = "Valeria"
 
-print(f"Hola", {nombre})
+print("Hola,", nombre)
 # a) Usando comas
 # (tu código aquí)
 
@@ -25,7 +25,7 @@ print(f"Hola", {nombre})
 # b) Usando +
 # (tu código aquí)
 
-
+print("Hola," + nombre)
 
 
 # 3. Imprime "Hola 156!" con el número en una variable
@@ -34,16 +34,16 @@ print(f"Hola", {nombre})
 # ---------------------------------------------------------------
 numero = 156
 
-
 # a) Usando comas
 # (tu código aquí)
 
+print("Hola", numero, "!")
 
 # b) Usando +
 # (tu código aquí)
 # BONUS: Corrige el error con conversión de tipos si aparece.
 
-
+print("Hola" + str(numero) + "!")
 
 
 # 4. Imprime "Me encanta comer X e Y" con dos de tus comidas favoritas
@@ -57,14 +57,19 @@ comida2 = "hamburguesa"
 # a) Con .format()
 # (tu código aquí)
 
+print("Me encanta comer {} e {}".format(comida1 , comida2))
 
 # b) Con f-string
 # (tu código aquí)
 
+print("Me encanta comer {comida1} e {comida2}")
 
 
-
+comidaFavorita = "Moster"
 # Desafío bonus: Usa al menos un método de cadena adicional.
 # Ejemplo: .upper(), .lower(), .replace(), etc.
 # ---------------------------------------------------------------
 # (tu código aquí)
+
+print(f"""¡ME ENCANTA COMER {comida1.upper()} y {comida2.upper()}!
+aunque me gusta mas la {comidaFavorita.lower()}.""")
