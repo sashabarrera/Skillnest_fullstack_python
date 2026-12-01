@@ -87,7 +87,7 @@ letras = [
     't', 'i', 'r', 'i', 'm', 'i', 'c', 'u', 'a', 'r', 'o'
 ]
 
-una = letras[10] + letras[4] + letras[1]
+una = letras[10].upper() + letras[4] + letras[1]
 rana = letras[2] + letras[1] + letras[4] + letras[6]
 toma = letras[11] + letras[21] + letras[15] + letras[3]
 agua = letras[1] + letras[5] + letras[10] + letras[1]
